@@ -20,14 +20,33 @@
     },
     {
       "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "whgC367WI2pp"
+      },
+      "id": "whgC367WI2pp"
+    },
+    {
+      "cell_type": "markdown",
       "id": "cell-header",
       "metadata": {
         "id": "cell-header"
       },
       "source": [
         "|<img src=\"https://www.udp.cl/cms/wp-content/uploads/2021/06/UDP_LogoRGB_2lineas_Color_SinFondo.png\" width=\"500\" height=\"100\">| <p> Ciencias de Datos para la Economía</p>  <p> Ingeniería Comercial </p><p>Control: Machine Learning</p> <p>Modelos de Regresión</p>|\n",
-        "|:---: | :--- |"
+        "|:---: | :--- |\n"
       ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "|<img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQcJwTZsAJLEmVTxlIfntTDG8Xu2LHGkeK6GhcMq-dYg&s=10\" width=\"150\" height=\"100\">| <p> Ciencias de Datos para la Economía</p>  <p> Ingeniería Comercial </p><p>Control: Machine Learning</p> <p>Modelos de Regresión</p>|\n",
+        "|:---: | :--- |"
+      ],
+      "metadata": {
+        "id": "fEN-iPcXIt7B"
+      },
+      "id": "fEN-iPcXIt7B"
     },
     {
       "cell_type": "markdown",
@@ -140,7 +159,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 2,
+      "execution_count": null,
       "id": "b580b85e",
       "metadata": {
         "colab": {
@@ -188,7 +207,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 3,
+      "execution_count": null,
       "id": "876a7cbf",
       "metadata": {
         "id": "876a7cbf"
@@ -223,7 +242,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 4,
+      "execution_count": null,
       "id": "4a392ada",
       "metadata": {
         "colab": {
@@ -424,7 +443,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 5,
+      "execution_count": null,
       "id": "089c8fb5",
       "metadata": {
         "id": "089c8fb5"
@@ -441,7 +460,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 6,
+      "execution_count": null,
       "id": "de2bed82",
       "metadata": {
         "id": "de2bed82"
@@ -453,7 +472,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 7,
+      "execution_count": null,
       "id": "c631f144",
       "metadata": {
         "colab": {
@@ -494,7 +513,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 8,
+      "execution_count": null,
       "id": "e16af4ea",
       "metadata": {
         "colab": {
@@ -535,7 +554,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 9,
+      "execution_count": null,
       "id": "22a259e8",
       "metadata": {
         "id": "22a259e8"
@@ -559,7 +578,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 10,
+      "execution_count": null,
       "id": "a0e8fba5",
       "metadata": {
         "colab": {
